@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>대신 춤추는 몸</title>
+<meta name="claude:search" content="참여형 미디어 설치 작품 《대신 춤추는 몸》의 아카이브 웹사이트. 포스터의 춤추는 실루엣 격자를 눌러 초록 선으로 몸을 이어 볼 수 있고, 작품 설명, 관람 흐름, 다섯 역할, 컨셉 텍스트, 인쇄물을 보여 준다. 회색 종이 바탕에 명조 글씨와 초록 선을 쓰며, 전체 화면 슬라이드쇼로도 볼 수 있다.">
+<meta name="description" content="관객의 몸짓에서 출발한 가상의 공연자들이 벽면 무대 위에서 재즈 앙상블을 이루는 참여형 미디어 설치 작품, 《대신 춤추는 몸》의 아카이브.">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="bar">
+  <a class="bar__title" href="#top" aria-label="맨 위로">
+    <span>대신 춤추는</span><span aria-hidden="true">-</span><span>몸</span>
+  </a>
+  <nav class="bar__nav" aria-label="섹션">
+    <a href="#work">작품</a>
+    <a href="#flow">관람 흐름</a>
+    <a href="#roles">역할</a>
+    <a href="#text">글</a>
+    <a href="#prints">인쇄물</a>
+  </nav>
+  <button class="bar__show" id="show-open" type="button">슬라이드쇼</button>
+</header>
+
+<main id="top">
+  <!-- 키 이미지: 포스터의 실루엣 격자를 그대로 무대로 옮긴 장면 -->
+  <section class="hero" aria-label="대신 춤추는 몸">
+    <div class="hero__center">
+    <div class="stage" id="stage">
+      <svg class="stage__lines" id="lines" viewBox="0 0 1501 1440" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <h1 class="stage__title" id="title">
+        <span data-k="0">대</span><span data-k="1">신</span><span data-k="2">춤</span><span data-k="3">추</span><span data-k="4">는</span>
+        <span class="sr">대신 춤추는 몸</span>
+      </h1>
+      <!-- figures injected by script.js -->
+    </div>
+    <div class="hero__foot">
+      <p class="hero__date"><time datetime="2026-12-11">2026.12.11</time></p>
+      <a class="hero__demo" href="#work">Demo &gt;</a>
+    </div>
+    <div class="hero__info">
+      <div class="hero__caption" id="caption">
+      <p class="cap__no" id="cap-no"></p>
+      <p class="cap__title" id="cap-title">몸 하나를 눌러 보세요.</p>
+      <p class="cap__desc" id="cap-desc">누른 몸은 자기 자세의 이름을 달고 무대에 남아 공연을 이어갑니다. 갈래는 마지막으로 무대에 선 몸에서 이어집니다.</p>
+    </div>
+      <div class="hero__round" id="round">
+      <p class="round__state" id="round-state">첫 몸이 무대에 서면 회차가 시작되어 1분 30초 동안 이어집니다.</p>
+      <div class="round__bar" aria-hidden="true"><i id="round-bar"></i></div>
+      <p class="round__meta" id="round-meta" hidden><span id="round-count">0</span>개의 몸, <span id="round-time">1:30</span> 남음 <button type="button" id="reset">무대 정리</button></p>
+    </div>
+    </div>
+    </div>
+    <p class="sr" id="live" aria-live="polite"></p>
+  </section>
+
+  <section class="block" id="work">
+    <h2 class="block__name">작품</h2>
+    <div class="block__body">
+      <p class="lede">《대신 춤추는 몸》은 관객의 몸짓에서 출발한 가상의 공연자들이 벽면 무대 위에서 각자의 역할로 재즈 앙상블을 이루는 참여형 미디어 설치 작품이다.</p>
+      <p>관객이 한 명씩 카메라 앞에 서면, 화면 속 3D 캐릭터가 관객의 움직임을 따라 하며 교감을 시작한다. 캐릭터는 흐르는 음악에 맞춰 리듬을 타고 짧은 춤 동작을 건넨 뒤, 다시 관객의 움직임에 느슨하게 호흡을 맞춘다. 이 과정이 끝나면 관객이 취한 자세를 바탕으로 무용수, 트럼펫, 피아노, 드럼, 콘트라베이스 가운데 하나의 역할이 정해지고 캐릭터는 본격적인 공연에 들어간다.</p>
+      <p>관객이 카메라 앞을 떠난 뒤에도 캐릭터는 무대를 떠나지 않고 연주와 춤을 이어간다. 이어서 참여한 다른 관객들의 캐릭터가 차례로 더해지면서, 무대 위에는 여러 공연자가 함께 호흡을 맞추는 재즈 앙상블이 완성된다.</p>
+      <p>각 캐릭터 위에는 닉네임 이름표가 함께 표시되어, 관객은 자리를 물러난 뒤에도 여럿이 어우러진 무대 속에서 자신의 몸짓으로부터 시작된 존재를 알아볼 수 있다.</p>
+    </div>
+  </section>
+
+  <section class="block" id="flow">
+    <h2 class="block__name">관람 흐름</h2>
+    <div class="block__body">
+      <ol class="flow">
+        <li><b>카메라 앞에 서기</b><span>한 명씩 카메라 앞에 서면 벽면 무대 속 캐릭터가 당신의 몸짓을 따라 합니다.</span></li>
+        <li><b>리듬 타기</b><span>캐릭터가 흐르는 음악에 맞춰 리듬을 타며 호흡을 나눕니다.</span></li>
+        <li><b>짧은 춤 건네기</b><span>캐릭터가 먼저 짧은 춤 동작을 건넵니다.</span></li>
+        <li><b>느슨하게 맞추기</b><span>다시 당신의 움직임에 느슨하게 호흡을 맞춥니다.</span></li>
+        <li><b>역할 정하기</b><span>마지막 자세를 바탕으로 다섯 역할 가운데 하나가 정해집니다.</span></li>
+        <li><b>공연 이어가기</b><span>자리를 떠난 뒤에도 캐릭터는 무대에 남아, 차례로 참여한 다른 공연자들과 앙상블을 이어갑니다.</span></li>
+        <li><b>함께 인사하기</b><span>한 회차가 마무리되면 공연자들이 함께 인사하고 무대가 정리된 뒤, 다음 관객을 맞는 새 회차가 시작됩니다.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="roles">
+    <h2 class="block__name">역할</h2>
+    <div class="block__body block__body--wide">
+      <ul class="roles">
+        <li><img class="fig-ico" src="assets/fig/ink/p21.png" alt="" loading="lazy"><b>무용수</b><span>무대에 서 보지 않은 다리</span></li>
+        <li><img class="fig-ico" src="assets/fig/ink/p34.png" alt="" loading="lazy"><b>트럼펫</b><span>악기에 불어넣어 보지 않은 숨</span></li>
+        <li><img class="fig-ico" src="assets/fig/ink/p11.png" alt="" loading="lazy"><b>피아노</b><span>피아노를 배우지 않은 손</span></li>
+        <li><img class="fig-ico" src="assets/fig/ink/p02.png" alt="" loading="lazy"><b>드럼</b><span>박자를 타는 발걸음</span></li>
+        <li><img class="fig-ico" src="assets/fig/ink/p29.png" alt="" loading="lazy"><b>콘트라베이스</b><span>서로의 리듬을 듣는 몸</span></li>
+      </ul>
+      <p class="note">무용수 역할을 맡은 캐릭터는 관객의 마지막 자세에서 첫 동작을 시작하며, 이후 음악에 맞춰 실시간으로 안무를 생성하는 AI 모델(Bailando++)과 관객의 팔 움직임에서 추출된 특징을 바탕으로 이어지는 춤을 만들어 낸다.</p>
+    </div>
+  </section>
+
+  <section class="essay" id="text" aria-labelledby="essay-h">
+    <h2 class="spread" id="essay-h"><span>나는</span><span>몇</span><span>개의</span><span>몸을</span><span>가지고</span><span>있을까.</span></h2>
+    <div class="essay__body">
+      <p>거울 앞에 선 몸, 사진 속에 남은 몸, 누군가의 기억 속에서 조금씩 다르게 움직이는 몸. 우리는 하나의 몸으로 살아가지만, 그 몸에서는 매 순간 수많은 가능성이 갈라져 나온다. 어깨를 조금 더 펴면 다른 사람이 되고, 손을 한 번 들어 올리면 아직 해보지 않은 동작이 시작된다. 그 대부분은 펼쳐지지 못한 채 접혀 있다. 피아노를 배우지 않은 손, 무대에 서 보지 않은 다리, 한 번도 악기에 불어넣어 보지 않은 숨. 그것들도 분명 나의 일부였다.</p>
+      <p>우리는 그렇게 펼쳐지지 못한 것들이 그냥 사라진다고 믿는다. 선택하지 않은 길은 지워지고, 하지 않은 동작은 아무 데도 남지 않는다고. 하지만 끝내 펼쳐지지 못한 결조차 몸의 자세와 머뭇거림 속에 미세한 흔적으로 남는다. 그리고 그렇게 배어 나온 몸짓은 생각보다 쉽게 한 사람의 몸을 떠난다. 아이는 어른의 걸음을 보며 걷는 법을 배우고, 나는 어느 날 거울 속에서 어머니의 웃음을 발견한다. 친구의 말버릇이 내 손짓에 묻어 있고, 오래전에 본 무용수의 회전이 무심코 내 어깨에서 되살아난다. 내 몸은 처음부터 여러 몸에게서 건너온 몸짓들로 지어져 있었다. 그렇다면 내 몸짓도 지금 어딘가로 건너가고 있을 것이다.</p>
+      <p>한 번 생겨난 몸짓은 나에게서 뻗어 나와 자기 길을 간다. 내가 무심코 들어 올린 손은 다른 곳에서 건반 위로 내려앉는 손이 될 수 있다. 머뭇거리며 내디딘 한 걸음은 다른 곳에서 박자를 타는 발걸음이 될 수 있다. 나는 그 손으로 피아노를 쳐 본 적이 없고, 그 걸음으로 무대를 가로질러 본 적도 없다. 그래도 그 손과 걸음은 나에게서 시작되었다.</p>
+      <p class="pull">그 몸을 나라고 부를 수 있을까.</p>
+      <p>그 몸은 내 얼굴을 하고 있지 않고, 내 이름으로 불리지 않을지도 모른다. 내가 가 보지 않은 곳에서, 내가 모르는 방식으로 움직인다. 그 움직임을 가만히 바라보고 있으면 알아볼 수 있다. 손끝이 잠깐 머뭇거리는 순간, 어깨가 살짝 기우는 각도, 팔을 들어 올릴 때의 고유한 결. 그것은 분명 내 것이다. 낯선 몸 안에서 나의 조각을 발견할 때, 우리는 이상한 반가움을 느낀다. 잃어버린 줄 알았던 것을 뜻밖의 장소에서 다시 만난 것처럼.</p>
+      <p>우리는 대개 자아가 피부에서 끝난다고 생각한다. 내가 느끼고 움직일 수 있는 범위까지가 나이고, 그 바깥은 세계라고. 하지만 나라는 것은 그렇게 단단한 그릇에 담겨 있지 않다. 나는 내가 남긴 말과 흔적 속에, 누군가 기억하는 내 모습 속에, 나에게서 출발해 다른 곳으로 흘러간 몸짓 속에 조금씩 흩어져 있다. 그 흩어짐은 나를 옅게 만들지 않는다. 나를 넓힌다. 나는 바깥이 접혀 생긴 주름이고, 그 주름은 다시 여러 갈래로 펼쳐진다.</p>
+      <p>그렇게 펼쳐진 몸은 혼자 있지 않다. 그 곁에는 다른 이들에게서 출발한 몸들이 있다. 누군가의 망설임에서 태어난 몸, 누군가의 웃음에서 태어난 몸, 누군가 한 번도 꺼내 보지 못한 대담함에서 태어난 몸. 그 몸들은 서로를 처음 만나지만 곧 서로의 리듬을 듣고, 서로의 움직임에 답한다. 내 몸짓에서 시작된 손이 건반을 누르면, 다른 사람의 몸짓에서 시작된 발이 그 소리에 맞춰 바닥을 딛는다. 우리 중 누구도 혼자서는 만들 수 없었던 장면이 그렇게 생겨난다.</p>
+      <p>자아가 확장된다는 것은 어쩌면 접혀 있던 내가 펼쳐지는 일일지도 모른다. 나에게서 뻗어 나온 갈래가 다른 이들에게서 피어난 갈래를 만나 함께 무언가를 이루어 가는 일. 내가 한 번도 건너가 보지 못한 리듬 속에서, 나의 한 갈래가 지금 다른 이들의 움직임과 호흡을 맞추고 있다. 그 순간 나는 나 혼자였을 때보다 조금 더 넓은 존재가 된다.</p>
+      <p class="pull">그리고 언젠가 나는 그 자리를 떠난다.</p>
+      <p>걸음을 돌려 나오는 동안에도 나에게서 시작된 몸은 계속 움직인다. 내가 지켜보지 않아도, 내가 그 자리에 머물러 있지 않아도 그 몸은 자기 공연을 이어간다. 처음에는 그것이 조금 낯설게 느껴질 수도 있다. 하지만 돌아보면 그것은 나라는 존재가 얻은 가장 넓은 여백이다. 내가 모든 순간에 머물지 않아도 나에게서 펼쳐진 갈래는 살아 있다는 것. 내가 멈춘 곳에서 또 다른 내가 시작된다는 것.</p>
+      <p class="pull">나는 몇 개의 몸을 가지고 있을까.</p>
+      <p>아마 내가 지금까지 지어 온 몸짓의 수만큼, 그리고 앞으로 지을 몸짓의 수만큼. 거울 앞에 선 몸 하나와, 그 몸짓에서 이어져 저마다의 무대를 찾아간 몸들. 그들은 나를 대신해 춤추거나 연주하며, 내가 떠난 자리에 남는다.</p>
+    </div>
+    <button class="coda" id="coda" type="button">
+      <span>나는 손을 들어 올린다.</span>
+      <span>또 하나의 몸이 시작된다.</span>
+    </button>
+  </section>
+
+  <section class="block block--prints" id="prints">
+    <h2 class="block__name">인쇄물</h2>
+    <div class="block__body block__body--wide">
+      <ul class="prints">
+        <li class="prints__poster"><button type="button" data-full="assets/print/poster-a.webp"><img src="assets/print/poster-a.webp" alt="포스터. 서른한 개의 춤추는 실루엣 사이로 초록 선이 '대신 춤추는' 글자를 지그재그로 잇는다." width="1501" height="2000" loading="lazy"></button><p>포스터, 3:4</p></li>
+        <li class="prints__poster"><button type="button" data-full="assets/print/poster-b.webp"><img src="assets/print/poster-b.webp" alt="포스터의 A판 비율 버전." width="1415" height="2000" loading="lazy"></button><p>포스터, A판</p></li>
+        <li class="prints__wide"><button type="button" data-full="assets/print/caption.webp"><img src="assets/print/caption.webp" alt="전시장 벽면 캡션. 작품 요약 설명문." width="1192" height="840" loading="lazy"></button><p>벽면 캡션</p></li>
+        <li><button type="button" data-full="assets/print/concept-1.webp"><img src="assets/print/concept-1.webp" alt="컨셉 텍스트 첫 장." width="1191" height="1684" loading="lazy"></button><p>컨셉 텍스트, 1장</p></li>
+        <li><button type="button" data-full="assets/print/concept-2.webp"><img src="assets/print/concept-2.webp" alt="컨셉 텍스트 둘째 장." width="1191" height="1684" loading="lazy"></button><p>컨셉 텍스트, 2장</p></li>
+        <li><button type="button" data-full="assets/print/concept-3.webp"><img src="assets/print/concept-3.webp" alt="컨셉 텍스트 셋째 장." width="1191" height="1684" loading="lazy"></button><p>컨셉 텍스트, 3장</p></li>
+        <li class="prints__wide"><button type="button" data-full="assets/print/reference.webp"><img src="assets/print/reference.webp" alt="참고 이미지. 사람 형상 속에서 해골이 몰래 춤추는 두 장의 액자." width="1685" height="1192" loading="lazy"></button><p>참고 이미지, 사람 많은 곳에서 몰래 춤추는 방법</p></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="foot__title">대신 춤추는 몸</p>
+  <p>참여형 미디어 설치, 벽면 투사</p>
+  <p><time datetime="2026-12-11">2026.12.11</time> Demo</p>
+</footer>
+
+<dialog class="viewer" id="viewer" aria-label="인쇄물 크게 보기">
+  <form method="dialog"><button class="viewer__close" type="submit">닫기</button></form>
+  <img id="viewer-img" alt="">
+</dialog>
+
+<div class="show" id="show" hidden role="dialog" aria-modal="true" aria-label="슬라이드쇼">
+  <div class="show__progress" aria-hidden="true"><i id="show-bar"></i></div>
+  <div class="show__stage" id="show-stage" aria-live="polite"></div>
+  <ol class="show__rail" id="show-rail" aria-label="섹션">
+    <li>작품</li><li>관람 흐름</li><li>역할</li><li>컨셉 텍스트</li><li>인쇄물</li>
+  </ol>
+  <div class="show__controls">
+    <p class="show__where"><span id="show-section"></span> <span class="show__count" id="show-count"></span></p>
+    <div class="show__buttons">
+      <button type="button" id="show-prev">이전</button>
+      <button type="button" id="show-play">일시정지</button>
+      <button type="button" id="show-next">다음</button>
+      <button type="button" id="show-close">닫기</button>
+    </div>
+  </div>
+</div>
+
+<script src="assets/poses.js"></script>
+<script src="script.js"></script>
+<script src="show.js"></script>
+</body>
+</html>
