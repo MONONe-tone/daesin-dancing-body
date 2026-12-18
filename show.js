@@ -57,7 +57,7 @@
     const OPEN = '나는 몇 개의 몸을 가지고 있을까.';
     const items = [...document.querySelectorAll('#text .essay__body p')].map(p =>
       p.classList.contains('pull') ? { pull: txt(p), h: `<p class="sl__pull">${esc(txt(p))}</p>` } : { h: `<p>${esc(txt(p))}</p>` });
-    items.push({ h: '<p class="sl__coda">나는 손을 들어 올린다.<br>또 하나의 몸이 시작된다.</p>' });
+    items.push({ h: '<p class="sl__coda">내 안에 잠재된,<br>아직 해 보지 않은 몸을 깨워 보자.</p>' });
     const pages = [];
     const probe = document.createElement('div');
     probe.innerHTML = doc(OPEN, '<div class="sl__cols"></div>', 'sl--essay');
